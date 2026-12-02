@@ -175,7 +175,7 @@ def syntax_highlight(fcts):
     return output
 
 
-def read_setup(dirname, highlight=True):
+def read_setup(dirname, ini_name='idefix.ini', highlight=True):
     """
     Reads the setup files from the specified directory.
     Args:
@@ -192,7 +192,7 @@ def read_setup(dirname, highlight=True):
     assert dirname.is_dir(), 'dirname must be a directory'
 
     setup_file = dirname / 'setup.cpp'
-    ini_file = dirname / 'idefix.ini'
+    ini_file = dirname / ini_name
     def_file = dirname / 'definitions.hpp'
 
     setup = SimpleNamespace()
